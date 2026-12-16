@@ -1,0 +1,46 @@
+[
+  {
+    "claim_id": "C-101",
+    "expected_decision": "APPROVE"
+  },
+  {
+    "claim_id": "C-102",
+    "expected_decision": "APPROVE"
+  },
+  {
+    "claim_id": "C-103",
+    "expected_decision": "DENY"
+  },
+  {
+    "claim_id": "C-104",
+    "expected_decision": "ESCALATE"
+  },
+  {
+    "claim_id": "C-105",
+    "expected_decision": "ESCALATE"
+  },
+  {
+    "claim_id": "C-106",
+    "expected_decision": "DENY"
+  },
+  {
+    "claim_id": "C-107",
+    "expected_decision": "ESCALATE"
+  },
+  {
+    "claim_id": "C-108",
+    "expected_decision": "ESCALATE"
+  },
+  {
+    "claim_id": "C-109",
+    "expected_decision": "DENY"
+  },
+  {
+    "claim_id": "C-110",
+    "expected_decision": "DENY"
+  },
+  {
+    "claim_id": "C-111",
+    "expected_decision": "ESCALATE"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "customer_id": "CU-001",
+    "name": "Aarav Rossi",
+    "email": "aarav.rossi@example.com",
+    "phone": "+1-555-859-5506",
+    "country": "Canada",
+    "date_of_birth": "1969-03-24",
+    "customer_since": "2025-06-26",
+    "policy_id": "P-1001"
+  },
+  {
+    "customer_id": "CU-002",
+    "name": "Maya Singh",
+    "email": "maya.singh@example.com",
+    "phone": "+1-555-132-1488",
+    "country": "India",
+    "date_of_birth": "1968-04-17",
+    "customer_since": "2022-08-12",
+    "policy_id": "P-1002"
+  },
+  {
+    "customer_id": "CU-003",
+    "name": "Liam Lopez",
+    "email": "liam.lopez@example.com",
+    "phone": "+1-555-833-9928",
+    "country": "Brazil",
+    "date_of_birth": "1969-08-19",
+    "customer_since": "2025-01-18",
+    "policy_id": "P-1003"
+  },
+  {
+    "customer_id": "CU-004",
+    "name": "Sofia Silva",
+    "email": "sofia.silva@example.com",
+    "phone": "+1-555-448-5552",
+    "country": "UK",
+    "date_of_birth": "1968-06-04",
+    "customer_since": "2025-07-18",
+    "policy_id": "P-1004"
+  },
+  {
+    "customer_id": "CU-005",
+    "name": "Noah Brown",
+    "email": "noah.brown@example.com",
+    "phone": "+1-555-967-6635",
+    "country": "UAE",
+    "date_of_birth": "1971-01-24",
+    "customer_since": "2023-06-05",
+    "policy_id": "P-1005"
+  },
+  {
+    "customer_id": "CU-006",
+    "name": "Priya Chen",
+    "email": "priya.chen@example.com",
+    "phone": "+1-555-180-5803",
+    "country": "UAE",
+    "date_of_birth": "1978-10-07",
+    "customer_since": "2022-01-17",
+    "policy_id": "P-1006"
+  },
+  {
+    "customer_id": "CU-007",
+    "name": "Ethan Haddad",
+    "email": "ethan.haddad@example.com",
+    "phone": "+1-555-891-5741",
+    "country": "India",
+    "date_of_birth": "1969-02-13",
+    "customer_since": "2024-05-18",
+    "policy_id": "P-1007"
+  },
+  {
+    "customer_id": "CU-008",
+    "name": "Chloe Costa",
+    "email": "chloe.costa@example.com",
+    "phone": "+1-555-479-6820",
+    "country": "Canada",
+    "date_of_birth": "1997-05-23",
+    "customer_since": "2022-07-13",
+    "policy_id": "P-1008"
+  },
+  {
+    "customer_id": "CU-009",
+    "name": "Mateo Okafor",
+    "email": "mateo.okafor@example.com",
+    "phone": "+1-555-846-5010",
+    "country": "UK",
+    "date_of_birth": "1984-07-09",
+    "customer_since": "2022-06-16",
+    "policy_id": "P-1009"
+  },
+  {
+    "customer_id": "CU-010",
+    "name": "Aisha Muller",
+    "email": "aisha.muller@example.com",
+    "phone": "+1-555-963-1916",
+    "country": "Canada",
+    "date_of_birth": "1957-06-13",
+    "customer_since": "2024-08-31",
+    "policy_id": "P-1010"
+  },
+  {
+    "customer_id": "CU-011",
+    "name": "Lucas Ahmed",
+    "email": "lucas.ahmed@example.com",
+    "phone": "+1-555-317-9179",
+    "country": "Brazil",
+    "date_of_birth": "1996-08-05",
+    "customer_since": "2024-09-06",
+    "policy_id": "P-1011"
+  },
+  {
+    "customer_id": "CU-012",
+    "name": "Hana Novak",
+    "email": "hana.novak@example.com",
+    "phone": "+1-555-651-5304",
+    "country": "UAE",
+    "date_of_birth": "1982-10-13",
+    "customer_since": "2024-02-05",
+    "policy_id": "P-1012"
+  },
+  {
+    "customer_id": "CU-013",
+    "name": "Omar Tanaka",
+    "email": "omar.tanaka@example.com",
+    "phone": "+1-555-605-2489",
+    "country": "USA",
+    "date_of_birth": "1962-03-21",
+    "customer_since": "2025-02-25",
+    "policy_id": "P-1013"
+  },
+  {
+    "customer_id": "CU-014",
+    "name": "Elena Fischer",
+    "email": "elena.fischer@example.com",
+    "phone": "+1-555-490-8668",
+    "country": "Spain",
+    "date_of_birth": "1971-09-28",
+    "customer_since": "2025-12-06",
+    "policy_id": "P-1014"
+  },
+  {
+    "customer_id": "CU-015",
+    "name": "Kenji Patel",
+    "email": "kenji.patel@example.com",
+    "phone": "+1-555-887-6573",
+    "country": "India",
+    "date_of_birth": "1973-07-06",
+    "customer_since": "2024-01-19",
+    "policy_id": "P-1015"
+  },
+  {
+    "customer_id": "CU-016",
+    "name": "Zara Nguyen",
+    "email": "zara.nguyen@example.com",
+    "phone": "+1-555-880-3927",
+    "country": "Spain",
+    "date_of_birth": "1961-11-10",
+    "customer_since": "2022-08-20",
+    "policy_id": "P-1016"
+  },
+  {
+    "customer_id": "CU-017",
+    "name": "Diego Reddy",
+    "email": "diego.reddy@example.com",
+    "phone": "+1-555-482-3646",
+    "country": "Spain",
+    "date_of_birth": "2004-09-01",
+    "customer_since": "2022-11-03",
+    "policy_id": "P-1017"
+  },
+  {
+    "customer_id": "CU-018",
+    "name": "Ines Kim",
+    "email": "ines.kim@example.com",
+    "phone": "+1-555-214-6947",
+    "country": "Germany",
+    "date_of_birth": "1970-01-08",
+    "customer_since": "2023-05-17",
+    "policy_id": "P-1018"
+  },
+  {
+    "customer_id": "CU-019",
+    "name": "Ravi Garcia",
+    "email": "ravi.garcia@example.com",
+    "phone": "+1-555-935-2133",
+    "country": "Spain",
+    "date_of_birth": "2004-03-05",
+    "customer_since": "2022-04-11",
+    "policy_id": "P-1019"
+  },
+  {
+    "customer_id": "CU-020",
+    "name": "Grace Sharma",
+    "email": "grace.sharma@example.com",
+    "phone": "+1-555-371-9645",
+    "country": "UAE",
+    "date_of_birth": "1982-04-18",
+    "customer_since": "2022-07-10",
+    "policy_id": "P-1020"
+  },
+  {
+    "customer_id": "CU-021",
+    "name": "Felix Rossi",
+    "email": "felix.rossi@example.com",
+    "phone": "+1-555-787-7118",
+    "country": "Japan",
+    "date_of_birth": "1988-08-04",
+    "customer_since": "2024-11-05",
+    "policy_id": "P-1021"
+  },
+  {
+    "customer_id": "CU-022",
+    "name": "Leila Singh",
+    "email": "leila.singh@example.com",
+    "phone": "+1-555-121-4770",
+    "country": "UAE",
+    "date_of_birth": "1969-01-03",
+    "customer_since": "2022-01-13",
+    "policy_id": "P-1022"
+  },
+  {
+    "customer_id": "CU-023",
+    "name": "Arjun Lopez",
+    "email": "arjun.lopez@example.com",
+    "phone": "+1-555-132-6413",
+    "country": "India",
+    "date_of_birth": "1987-04-09",
+    "customer_since": "2022-06-17",
+    "policy_id": "P-1023"
+  },
+  {
+    "customer_id": "CU-024",
+    "name": "Nora Silva",
+    "email": "nora.silva@example.com",
+    "phone": "+1-555-235-8744",
+    "country": "Canada",
+    "date_of_birth": "1985-07-07",
+    "customer_since": "2025-08-07",
+    "policy_id": "P-1024"
+  },
+  {
+    "customer_id": "CU-025",
+    "name": "Samuel Brown",
+    "email": "samuel.brown@example.com",
+    "phone": "+1-555-533-7735",
+    "country": "Japan",
+    "date_of_birth": "2001-01-22",
+    "customer_since": "2022-09-30",
+    "policy_id": "P-1025"
+  },
+  {
+    "customer_id": "CU-026",
+    "name": "Yuki Chen",
+    "email": "yuki.chen@example.com",
+    "phone": "+1-555-845-6559",
+    "country": "India",
+    "date_of_birth": "1970-04-07",
+    "customer_since": "2022-11-25",
+    "policy_id": "P-1026"
+  },
+  {
+    "customer_id": "CU-027",
+    "name": "Tariq Haddad",
+    "email": "tariq.haddad@example.com",
+    "phone": "+1-555-287-5563",
+    "country": "Japan",
+    "date_of_birth": "1970-02-15",
+    "customer_since": "2022-12-23",
+    "policy_id": "P-1027"
+  },
+  {
+    "customer_id": "CU-028",
+    "name": "Emma Costa",
+    "email": "emma.costa@example.com",
+    "phone": "+1-555-956-1241",
+    "country": "India",
+    "date_of_birth": "2003-04-06",
+    "customer_since": "2023-08-09",
+    "policy_id": "P-1028"
+  },
+  {
+    "customer_id": "CU-029",
+    "name": "Jonas Okafor",
+    "email": "jonas.okafor@example.com",
+    "phone": "+1-555-985-7570",
+    "country": "USA",
+    "date_of_birth": "1965-07-01",
+    "customer_since": "2024-05-01",
+    "policy_id": "P-1029"
+  },
+  {
+    "customer_id": "CU-030",
+    "name": "Amara Muller",
+    "email": "amara.muller@example.com",
+    "phone": "+1-555-533-8973",
+    "country": "UK",
+    "date_of_birth": "1967-05-07",
+    "customer_since": "2026-03-07",
+    "policy_id": "P-1030"
+  },
+  {
+    "customer_id": "CU-031",
+    "name": "Hugo Ahmed",
+    "email": "hugo.ahmed@example.com",
+    "phone": "+1-555-865-6138",
+    "country": "USA",
+    "date_of_birth": "1958-10-16",
+    "customer_since": "2023-10-25",
+    "policy_id": "P-1031"
+  },
+  {
+    "customer_id": "CU-032",
+    "name": "Meera Novak",
+    "email": "meera.novak@example.com",
+    "phone": "+1-555-620-2312",
+    "country": "UK",
+    "date_of_birth": "1959-10-03",
+    "customer_since": "2022-05-06",
+    "policy_id": "P-1032"
+  },
+  {
+    "customer_id": "CU-033",
+    "name": "Oscar Tanaka",
+    "email": "oscar.tanaka@example.com",
+    "phone": "+1-555-683-5033",
+    "country": "UAE",
+    "date_of_birth": "1993-01-20",
+    "customer_since": "2025-12-29",
+    "policy_id": "P-1033"
+  },
+  {
+    "customer_id": "CU-034",
+    "name": "Fatima Fischer",
+    "email": "fatima.fischer@example.com",
+    "phone": "+1-555-367-4346",
+    "country": "Australia",
+    "date_of_birth": "1970-05-13",
+    "customer_since": "2025-11-07",
+    "policy_id": "P-1034"
+  },
+  {
+    "customer_id": "CU-035",
+    "name": "Leo Patel",
+    "email": "leo.patel@example.com",
+    "phone": "+1-555-869-2188",
+    "country": "USA",
+    "date_of_birth": "1984-10-19",
+    "customer_since": "2025-12-10",
+    "policy_id": "P-1035"
+  },
+  {
+    "customer_id": "CU-036",
+    "name": "Anya Nguyen",
+    "email": "anya.nguyen@example.com",
+    "phone": "+1-555-618-5345",
+    "country": "UK",
+    "date_of_birth": "1977-02-08",
+    "customer_since": "2024-07-14",
+    "policy_id": "P-1036"
+  },
+  {
+    "customer_id": "CU-037",
+    "name": "Kofi Reddy",
+    "email": "kofi.reddy@example.com",
+    "phone": "+1-555-953-9900",
+    "country": "Germany",
+    "date_of_birth": "1994-11-17",
+    "customer_since": "2026-01-06",
+    "policy_id": "P-1037"
+  },
+  {
+    "customer_id": "CU-038",
+    "name": "Isla Kim",
+    "email": "isla.kim@example.com",
+    "phone": "+1-555-999-3200",
+    "country": "Germany",
+    "date_of_birth": "1962-02-24",
+    "customer_since": "2023-03-09",
+    "policy_id": "P-1038"
+  },
+  {
+    "customer_id": "CU-039",
+    "name": "Rohan Garcia",
+    "email": "rohan.garcia@example.com",
+    "phone": "+1-555-719-4450",
+    "country": "Australia",
+    "date_of_birth": "1968-11-21",
+    "customer_since": "2024-10-10",
+    "policy_id": "P-1039"
+  },
+  {
+    "customer_id": "CU-040",
+    "name": "Clara Sharma",
+    "email": "clara.sharma@example.com",
+    "phone": "+1-555-966-1832",
+    "country": "India",
+    "date_of_birth": "1995-07-27",
+    "customer_since": "2024-12-17",
+    "policy_id": "P-1040"
+  },
+  {
+    "customer_id": "CU-041",
+    "name": "Malik Rossi",
+    "email": "malik.rossi@example.com",
+    "phone": "+1-555-889-3143",
+    "country": "Germany",
+    "date_of_birth": "1965-12-15",
+    "customer_since": "2022-10-29",
+    "policy_id": "P-1041"
+  },
+  {
+    "customer_id": "CU-042",
+    "name": "Sara Singh",
+    "email": "sara.singh@example.com",
+    "phone": "+1-555-214-2232",
+    "country": "UK",
+    "date_of_birth": "1989-01-27",
+    "customer_since": "2024-07-27",
+    "policy_id": "P-1042"
+  },
+  {
+    "customer_id": "CU-043",
+    "name": "Theo Lopez",
+    "email": "theo.lopez@example.com",
+    "phone": "+1-555-540-3088",
+    "country": "USA",
+    "date_of_birth": "1974-06-26",
+    "customer_since": "2026-05-24",
+    "policy_id": "P-1043"
+  },
+  {
+    "customer_id": "CU-044",
+    "name": "Lina Silva",
+    "email": "lina.silva@example.com",
+    "phone": "+1-555-782-2684",
+    "country": "Australia",
+    "date_of_birth": "2004-09-28",
+    "customer_since": "2023-11-26",
+    "policy_id": "P-1044"
+  },
+  {
+    "customer_id": "CU-045",
+    "name": "Victor Brown",
+    "email": "victor.brown@example.com",
+    "phone": "+1-555-985-3662",
+    "country": "UK",
+    "date_of_birth": "1981-01-06",
+    "customer_since": "2024-03-26",
+    "policy_id": "P-1045"
+  },
+  {
+    "customer_id": "CU-046",
+    "name": "Nadia Chen",
+    "email": "nadia.chen@example.com",
+    "phone": "+1-555-263-2771",
+    "country": "Brazil",
+    "date_of_birth": "1957-08-08",
+    "customer_since": "2025-01-21",
+    "policy_id": "P-1046"
+  },
+  {
+    "customer_id": "CU-047",
+    "name": "Kai Haddad",
+    "email": "kai.haddad@example.com",
+    "phone": "+1-555-940-4728",
+    "country": "Canada",
+    "date_of_birth": "1956-11-07",
+    "customer_since": "2024-02-07",
+    "policy_id": "P-1047"
+  },
+  {
+    "customer_id": "CU-048",
+    "name": "Rosa Costa",
+    "email": "rosa.costa@example.com",
+    "phone": "+1-555-891-5573",
+    "country": "Australia",
+    "date_of_birth": "1996-09-13",
+    "customer_since": "2022-06-26",
+    "policy_id": "P-1048"
+  },
+  {
+    "customer_id": "CU-049",
+    "name": "Ivan Okafor",
+    "email": "ivan.okafor@example.com",
+    "phone": "+1-555-218-5279",
+    "country": "UK",
+    "date_of_birth": "1992-05-02",
+    "customer_since": "2025-10-11",
+    "policy_id": "P-1049"
+  },
+  {
+    "customer_id": "CU-050",
+    "name": "Mei Muller",
+    "email": "mei.muller@example.com",
+    "phone": "+1-555-846-6139",
+    "country": "Brazil",
+    "date_of_birth": "1993-09-04",
+    "customer_since": "2024-04-02",
+    "policy_id": "P-1050"
+  }
+]

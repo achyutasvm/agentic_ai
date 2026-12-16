@@ -1,0 +1,416 @@
+[
+  {
+    "history_id": "H-0001",
+    "customer_id": "CU-001",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2025-08-19",
+    "amount_usd": 120,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0002",
+    "customer_id": "CU-002",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Bus",
+    "incident_date": "2025-08-06",
+    "amount_usd": 900,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0003",
+    "customer_id": "CU-004",
+    "claim_type": "Lost or damaged baggage",
+    "transport_mode": "Bus",
+    "incident_date": "2024-06-07",
+    "amount_usd": 1300,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0004",
+    "customer_id": "CU-005",
+    "claim_type": "Lost or damaged baggage",
+    "transport_mode": "Rail",
+    "incident_date": "2024-09-19",
+    "amount_usd": 250,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0005",
+    "customer_id": "CU-007",
+    "claim_type": "Missed connection",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2024-08-23",
+    "amount_usd": 900,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0006",
+    "customer_id": "CU-008",
+    "claim_type": "Rental car damage",
+    "transport_mode": "Rental car",
+    "incident_date": "2026-09-05",
+    "amount_usd": 400,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0007",
+    "customer_id": "CU-008",
+    "claim_type": "Missed connection",
+    "transport_mode": "Rail",
+    "incident_date": "2026-05-18",
+    "amount_usd": 2200,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0008",
+    "customer_id": "CU-008",
+    "claim_type": "Rental car damage",
+    "transport_mode": "Rental car",
+    "incident_date": "2026-01-08",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0009",
+    "customer_id": "CU-014",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Rental car",
+    "incident_date": "2025-04-06",
+    "amount_usd": 400,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0010",
+    "customer_id": "CU-016",
+    "claim_type": "Missed connection",
+    "transport_mode": "Air",
+    "incident_date": "2026-01-28",
+    "amount_usd": 120,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0011",
+    "customer_id": "CU-018",
+    "claim_type": "Trip delay",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2024-12-29",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0012",
+    "customer_id": "CU-019",
+    "claim_type": "Rental car damage",
+    "transport_mode": "Rental car",
+    "incident_date": "2025-04-27",
+    "amount_usd": 250,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0013",
+    "customer_id": "CU-021",
+    "claim_type": "Missed connection",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2026-02-03",
+    "amount_usd": 900,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0014",
+    "customer_id": "CU-023",
+    "claim_type": "Trip delay",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2026-05-31",
+    "amount_usd": 250,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0015",
+    "customer_id": "CU-023",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Rental car",
+    "incident_date": "2025-10-29",
+    "amount_usd": 900,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0016",
+    "customer_id": "CU-023",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Rental car",
+    "incident_date": "2026-02-21",
+    "amount_usd": 650,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0017",
+    "customer_id": "CU-023",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2026-07-16",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0018",
+    "customer_id": "CU-023",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Bus",
+    "incident_date": "2026-06-01",
+    "amount_usd": 2200,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0019",
+    "customer_id": "CU-025",
+    "claim_type": "Trip delay",
+    "transport_mode": "Bus",
+    "incident_date": "2025-06-22",
+    "amount_usd": 250,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0020",
+    "customer_id": "CU-026",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Air",
+    "incident_date": "2025-10-23",
+    "amount_usd": 250,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0021",
+    "customer_id": "CU-028",
+    "claim_type": "Missed connection",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2024-10-05",
+    "amount_usd": 250,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0022",
+    "customer_id": "CU-029",
+    "claim_type": "Lost or damaged baggage",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2025-07-25",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0023",
+    "customer_id": "CU-031",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Air",
+    "incident_date": "2025-08-13",
+    "amount_usd": 2200,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0024",
+    "customer_id": "CU-032",
+    "claim_type": "Lost or damaged baggage",
+    "transport_mode": "Bus",
+    "incident_date": "2026-09-09",
+    "amount_usd": 2200,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0025",
+    "customer_id": "CU-033",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Rental car",
+    "incident_date": "2025-03-13",
+    "amount_usd": 2200,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0026",
+    "customer_id": "CU-034",
+    "claim_type": "Lost or damaged baggage",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2026-02-03",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0027",
+    "customer_id": "CU-035",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2025-10-06",
+    "amount_usd": 1300,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0028",
+    "customer_id": "CU-036",
+    "claim_type": "Missed connection",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2024-02-17",
+    "amount_usd": 900,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0029",
+    "customer_id": "CU-037",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Air",
+    "incident_date": "2025-12-06",
+    "amount_usd": 120,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0030",
+    "customer_id": "CU-037",
+    "claim_type": "Rental car damage",
+    "transport_mode": "Rental car",
+    "incident_date": "2026-07-28",
+    "amount_usd": 120,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0031",
+    "customer_id": "CU-037",
+    "claim_type": "Lost or damaged baggage",
+    "transport_mode": "Rail",
+    "incident_date": "2026-03-25",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0032",
+    "customer_id": "CU-037",
+    "claim_type": "Rental car damage",
+    "transport_mode": "Rental car",
+    "incident_date": "2026-04-16",
+    "amount_usd": 2200,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0033",
+    "customer_id": "CU-038",
+    "claim_type": "Trip delay",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2024-05-14",
+    "amount_usd": 120,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0034",
+    "customer_id": "CU-039",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Air",
+    "incident_date": "2026-01-29",
+    "amount_usd": 2200,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0035",
+    "customer_id": "CU-044",
+    "claim_type": "Missed connection",
+    "transport_mode": "Air",
+    "incident_date": "2026-04-12",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0036",
+    "customer_id": "CU-044",
+    "claim_type": "Missed connection",
+    "transport_mode": "Rail",
+    "incident_date": "2025-02-15",
+    "amount_usd": 1300,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0037",
+    "customer_id": "CU-045",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Rental car",
+    "incident_date": "2026-07-12",
+    "amount_usd": 1300,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0038",
+    "customer_id": "CU-045",
+    "claim_type": "Lost or damaged baggage",
+    "transport_mode": "Air",
+    "incident_date": "2026-07-14",
+    "amount_usd": 900,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0039",
+    "customer_id": "CU-045",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2026-04-29",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0040",
+    "customer_id": "CU-045",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Rail",
+    "incident_date": "2026-08-28",
+    "amount_usd": 120,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0041",
+    "customer_id": "CU-046",
+    "claim_type": "Trip delay",
+    "transport_mode": "Air",
+    "incident_date": "2024-06-13",
+    "amount_usd": 400,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0042",
+    "customer_id": "CU-046",
+    "claim_type": "Lost or damaged baggage",
+    "transport_mode": "Air",
+    "incident_date": "2024-11-07",
+    "amount_usd": 900,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0043",
+    "customer_id": "CU-048",
+    "claim_type": "Rental car damage",
+    "transport_mode": "Rental car",
+    "incident_date": "2024-05-26",
+    "amount_usd": 650,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0044",
+    "customer_id": "CU-049",
+    "claim_type": "Missed connection",
+    "transport_mode": "Rail",
+    "incident_date": "2024-09-21",
+    "amount_usd": 250,
+    "decision": "APPROVED"
+  },
+  {
+    "history_id": "H-0045",
+    "customer_id": "CU-050",
+    "claim_type": "Trip cancellation",
+    "transport_mode": "Cruise/Ferry",
+    "incident_date": "2024-06-10",
+    "amount_usd": 650,
+    "decision": "DENIED"
+  },
+  {
+    "history_id": "H-0046",
+    "customer_id": "CU-050",
+    "claim_type": "Medical emergency",
+    "transport_mode": "Rental car",
+    "incident_date": "2024-05-23",
+    "amount_usd": 400,
+    "decision": "APPROVED"
+  }
+]

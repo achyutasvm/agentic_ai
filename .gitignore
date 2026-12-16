@@ -1,0 +1,17 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Generated data: rebuild with the load scripts (see README)
+stores/
+eval/*.db
+
+# macOS / editor clutter
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets, in case any are added later (API keys for the agent, etc.)
+.env
+.env.*
